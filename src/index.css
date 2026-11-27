@@ -1,27 +1,70 @@
 @import "tailwindcss";
-@import './styles/globals.css';
-@import './styles/animations.css';
 
-/* Enable class-based dark mode variant in Tailwind CSS v4 */
-@custom-variant dark (&:where(.dark, .dark *));
+@layer base {
+  :root {
+    --font-heading: 'Plus Jakarta Sans', 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
 
-@theme {
-  --color-accent: var(--color-accent);
-  --color-accent-dark: var(--color-accent-dark);
-  --color-alt: var(--color-alt);
-  --color-success: var(--color-success);
+    /* Dark-Emerald Design System Variables */
+    --canvas-dark: #090909;
+    --surface-dark: #111111;
+    --surface-elevated: #151515;
+    --surface-card: #141414;
 
-  --color-bg-primary: var(--bg-primary);
-  --color-bg-secondary: var(--bg-secondary);
-  --color-bg-tertiary: var(--bg-tertiary);
+    --emerald-primary: #00a86b;
+    --emerald-hover: #00925d;
+    --emerald-light: #00c77f;
+    --emerald-glow: rgba(0, 168, 107, 0.25);
+  }
 
-  --color-text-primary: var(--text-primary);
-  --color-text-secondary: var(--text-secondary);
-  --color-text-muted: var(--text-muted);
+  html {
+    scroll-behavior: smooth;
+    background-color: #090909;
+    color: #e5e5e5;
+    font-family: var(--font-sans);
+  }
 
-  --color-border-primary: var(--border-primary);
-  --color-border-secondary: var(--border-secondary);
+  body {
+    background-color: #090909;
+    color: #e5e5e5;
+    overflow-x: hidden;
+  }
 
-  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  --font-mono: 'Fira Code', monospace;
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+  }
+}
+
+/* Ghost Watermark Background Headings */
+.ghost-watermark {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.05);
+  color: transparent;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Subtle Emerald Neon Glow */
+.emerald-glow {
+  box-shadow: 0 0 25px rgba(0, 168, 107, 0.2), 0 0 50px rgba(0, 168, 107, 0.05);
+}
+
+.emerald-glow-sm {
+  box-shadow: 0 0 15px rgba(0, 168, 107, 0.2);
+}
+
+/* Custom Emerald Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 168, 107, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 168, 107, 0.6);
 }
