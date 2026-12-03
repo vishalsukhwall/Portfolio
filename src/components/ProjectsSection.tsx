@@ -12,8 +12,7 @@ import {
 import { GitHubIcon } from './common/Icons';
 import {
   PROJECTS_DATA,
-  type ProjectCategory,
-  type ProjectItem
+  type ProjectCategory
 } from '../data/portfolioData';
 
 const CATEGORIES: ProjectCategory[] = ['All', 'Full-Stack', 'AI / ML', 'Data & Analytics'];

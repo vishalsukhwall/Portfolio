@@ -166,13 +166,12 @@ const PROFILE_DATA = {
   name: 'Vishal Sukhwal',
   greeting: 'Hi, myself Vishal',
   roles: [
-    'Full-Stack Developer',
-    'AI & ML Builder',
-    'Data Analytics Enthusiast',
-    'Software Engineer'
+    'AI & ML Engineer',
+    'Data Scientist',
+    'Data Analyst'
   ],
   tagline: 'I make the complex simple.',
-  bio: 'Full-Stack Developer and AI / Data Builder passionate about crafting responsive, scalable web applications, machine learning architectures, and executive Power BI analytics dashboards. Hands-on internship experience at Kvanta Labs developing enterprise full-stack solutions.',
+  bio: 'AI / Data Builder passionate about crafting responsive, scalable web applications, machine learning architectures, and executive Power BI analytics dashboards. Hands-on internship experience at Kvanta Labs developing enterprise full-stack solutions.',
   phone: '8302816683',
   phoneDisplay: '+91 83028 16683',
   email: 'vishalsukhwal33@gmail.com',
@@ -947,11 +946,11 @@ export const App: React.FC = () => {
             <div className="flex flex-col text-left leading-tight">
               <span className="text-sm sm:text-base font-bold text-white tracking-tight group-hover:text-neutral-100 transition-colors flex items-center gap-0.5">
                 <span>Vishal Sukhwal</span>
-                <span className="text-[#00a86b] text-base font-black leading-none"></span>
+                <span className="text-[#00a86b] text-base font-black leading-none">.</span>
               </span>
-              {/* <span className="text-[10px] sm:text-[11px] font-mono text-neutral-400 tracking-normal font-normal">
-                Full-Stack & AI Builder
-              </span> */}
+              <span className="text-[10px] sm:text-[11px] font-mono text-neutral-400 tracking-normal font-normal">
+                AI/ML &amp; Data Science
+              </span>
             </div>
           </a>
 
@@ -1041,8 +1040,8 @@ export const App: React.FC = () => {
                 {/* Left Column: Greeting, Rotating Role, Tagline, CTAs */}
                 <div className="lg:col-span-7 space-y-6">
                   <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-mono text-neutral-300">
-                    <span className="w-2 h-2 rounded-full bg-[#00a86b] animate-pulse" />
-                    <span>Available for Full-Stack &amp; AI Engineering Roles</span>
+                    <span className="w-2 h-2 rounded-full bg-[#00a86b] animate-pulse flex-shrink-0" />
+                    <span>Available for AI/ML, Data Science &amp; Data Analyst Roles</span>
                   </div>
 
                   <div className="space-y-4">
@@ -1053,14 +1052,13 @@ export const App: React.FC = () => {
                         <span className="text-[#00a86b] relative inline-block underline decoration-[#00a86b]/40 underline-offset-8 decoration-2">
                           Vishal
                         </span>
-                        <span className="inline-block hover:rotate-12 transition-transform cursor-default"></span>
                       </h2>
                     </div>
 
-                    {/* Rotating Role Headline with dedicated min-height so it never shifts or feels cramped */}
-                    <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.15] min-h-[4rem] sm:min-h-[4.8rem] flex items-center flex-wrap">
+                    {/* Rotating Role Headline with dedicated min-height so it never shifts or clips */}
+                    <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.2] min-h-[3.5rem] sm:min-h-[4.25rem] flex items-center flex-wrap">
                       <span>I am&nbsp;</span>
-                      <span className="text-[#00a86b] relative inline-block break-words">
+                      <span className="text-[#00a86b] relative inline-block">
                         {displayedRole}
                         <span className="inline-block w-[3px] sm:w-[4px] h-[0.9em] bg-[#00a86b] ml-1.5 animate-pulse align-middle" />
                       </span>
@@ -1225,7 +1223,7 @@ export const App: React.FC = () => {
                     Who am I?
                   </span>
                   <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
-                    Full-Stack Developer, AI Builder &amp; Problem Solver based in Udaipur.
+                    AI/ML, Data Science &amp; Analytics Builder
                   </h2>
                 </div>
 

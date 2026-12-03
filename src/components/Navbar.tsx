@@ -80,7 +80,7 @@ export const Navbar: React.FC = () => {
               <span className="text-[#00a86b] text-base font-black leading-none">.</span>
             </span>
             <span className="text-[10px] sm:text-[11px] font-mono text-neutral-400 tracking-normal font-normal">
-              Full-Stack & AI Builder
+              AI/ML &amp; Data Science
             </span>
           </div>
         </a>

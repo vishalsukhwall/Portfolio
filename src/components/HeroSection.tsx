@@ -56,20 +56,25 @@ export const HeroSection: React.FC = () => {
             {/* Left Column: Greeting, Rotating Role, Tagline, CTAs */}
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-mono text-neutral-300">
-                <span className="w-2 h-2 rounded-full bg-[#00a86b] animate-pulse" />
+                <span className="w-2 h-2 rounded-full bg-[#00a86b] animate-pulse flex-shrink-0" />
                 <span>{PROFILE_DATA.status}</span>
               </div>
 
-              <div className="space-y-3">
-                <p className="text-xl sm:text-2xl font-serif text-neutral-400 font-normal">
-                  Hi There!
-                </p>
+              <div className="space-y-4">
+                <div className="inline-block">
+                  <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[2.6rem] font-black text-white tracking-tight flex items-center gap-2 sm:gap-3 flex-wrap">
+                    <span className="text-neutral-200">Hi, myself</span>
+                    <span className="text-[#00a86b] relative inline-block underline decoration-[#00a86b]/40 underline-offset-8 decoration-2">
+                      Vishal
+                    </span>
+                  </h2>
+                </div>
 
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.1]">
-                  I am{' '}
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.2] min-h-[3.5rem] sm:min-h-[4.25rem] flex items-center flex-wrap">
+                  <span>I am&nbsp;</span>
                   <span className="text-[#00a86b] relative inline-block">
                     {displayedText}
-                    <span className="inline-block w-[3px] h-[0.9em] bg-[#00a86b] ml-1.5 animate-pulse align-middle" />
+                    <span className="inline-block w-[3px] sm:w-[4px] h-[0.9em] bg-[#00a86b] ml-1.5 animate-pulse align-middle" />
                   </span>
                 </h1>
 

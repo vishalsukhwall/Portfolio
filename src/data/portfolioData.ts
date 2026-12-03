@@ -125,10 +125,9 @@ export const PROFILE_DATA = {
   name: 'Vishal Sukhwal',
   headline: 'Full-Stack Developer & AI / Data Builder',
   roles: [
-    'Developer',
-    'Full-Stack Builder',
     'AI & ML Engineer',
-    'Data Analytics Enthusiast',
+    'Data Scientist',
+    'Data Analyst',
   ],
   tagline: 'I make the complex simple.',
   bio: 'I am a Full-Stack Developer and AI/Data Builder passionate about crafting scalable web architectures, production machine learning pipelines, and insightful data analytics dashboards. With experience developing full-stack platforms at Kvanta Labs and building intelligent developer tools like CodeLens AI, I combine clean software design with practical AI workflows to solve real-world problems.',
@@ -136,7 +135,7 @@ export const PROFILE_DATA = {
   phone: '8302816683',
   phoneDisplay: '+91 83028 16683',
   location: 'Udaipur, Rajasthan, India',
-  status: 'Available for Full-Time Roles & High-Impact Contracts',
+  status: 'Available for AI/ML, Data Science & Data Analyst Roles',
   aboutMeta: [
     { label: 'Name', value: 'Vishal Sukhwal' },
     { label: 'From', value: 'Udaipur, Rajasthan, India' },
