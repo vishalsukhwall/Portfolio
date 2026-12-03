@@ -2643,7 +2643,8 @@ export const App: React.FC = () => {
                         Your Email *
                       </label>
                       <input
-                        type="email"
+                       
+                       type="email"
                         required
                         placeholder="name@example.com"
                         value={contactEmail}
