@@ -527,28 +527,28 @@ const DEFAULT_CERTIFICATES: CertificateItem[] = [
     description:
       'Theoretical and applied foundations of generative models, LLM architectures, and Responsible AI principles.',
   },
-  {
-    id: 'cert-ai-agent-mastery',
-    title: 'From Prompts to Actions: AI Agent Mastery',
-    issuer: 'AI Agent Certification Lab',
-    issueDate: 'Apr 2026',
-    category: 'Data & AI',
-    credentialUrl: 'https://www.coursera.org',
-    skills: ['Autonomous Agents', 'LangChain', 'Tool Calling', 'RAG Architectures'],
-    description:
-      'Hands-on architectural certification covering multi-agent orchestration, tool routing, and memory persistence in LLMs.',
-  },
-  {
-    id: 'cert-oracle-course',
-    title: 'Oracle Certification Course',
-    issuer: 'Oracle University',
-    issueDate: '2026',
-    category: 'Other',
-    credentialUrl: 'https://education.oracle.com',
-    skills: ['SQL Fundamentals', 'Relational Database Design', 'Cloud Infrastructure', 'PL/SQL'],
-    description:
-      'Comprehensive curriculum evaluating relational database design, query optimization, and enterprise database administration.',
-  },
+  // {
+  //   id: 'cert-ai-agent-mastery',
+  //   title: 'From Prompts to Actions: AI Agent Mastery',
+  //   issuer: 'AI Agent Certification Lab',
+  //   issueDate: 'Apr 2026',
+  //   category: 'Data & AI',
+  //   credentialUrl: 'https://www.coursera.org',
+  //   skills: ['Autonomous Agents', 'LangChain', 'Tool Calling', 'RAG Architectures'],
+  //   description:
+  //     'Hands-on architectural certification covering multi-agent orchestration, tool routing, and memory persistence in LLMs.',
+  // },
+  // {
+  //   id: 'cert-oracle-course',
+  //   title: 'Oracle Certification Course',
+  //   issuer: 'Oracle University',
+  //   issueDate: '2026',
+  //   category: 'Other',
+  //   credentialUrl: 'https://education.oracle.com',
+  //   skills: ['SQL Fundamentals', 'Relational Database Design', 'Cloud Infrastructure', 'PL/SQL'],
+  //   description:
+  //     'Comprehensive curriculum evaluating relational database design, query optimization, and enterprise database administration.',
+  // },
 ];
 
 const RESUME_DATA = {
